@@ -50,7 +50,7 @@ export const Footer: React.FC = () => {
         {/* Linha de rodapé final */}
         <div className="mt-12 border-t border-zinc-900 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-[10px] text-zinc-600">
-            &copy; {currentYear} Guanhães Notícias. Todos os direitos reservados.
+            &copy; {currentYear} DG Sistemas. Todos os direitos reservados.
           </p>
           <div className="flex gap-4 text-[10px] text-zinc-600">
             <Link href="/politica-de-privacidade" className="hover:text-zinc-400 transition-colors">Política de Privacidade</Link>
