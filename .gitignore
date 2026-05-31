@@ -1,0 +1,48 @@
+# Dependências
+node_modules/
+/frontend/node_modules/
+/backend/node_modules/
+
+# Logs e builds
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+lerna-debug.log*
+dist/
+/frontend/.next/
+/frontend/out/
+/backend/dist/
+build/
+
+# Variáveis de ambiente sensitivas
+.env
+.env.production
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Docker e volumes persistentes locais
+.docker-data/
+postgres_data/
+redis_data/
+
+# Uploads locais de mídia
+uploads/
+/backend/uploads/
+/frontend/public/uploads/
+
+# IDEs e editores
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Banco de dados local SQLite
+database/
+*.db

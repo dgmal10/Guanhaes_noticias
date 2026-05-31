@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* Configuração do seletor manual de tema escuro para o Tailwind v4 */
+@variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #f4f4f5; /* bg-zinc-50 */
+  --foreground: #09090b; /* text-zinc-950 */
+}
+
+/* Quando a classe .dark estiver presente na tag html */
+.dark {
+  --background: #09090b; /* bg-zinc-950 */
+  --foreground: #fafafa; /* text-zinc-50 */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Animação do Feed de Notícias em Tempo Real (Marquee) */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  animation: marquee 35s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
